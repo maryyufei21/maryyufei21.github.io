@@ -8,15 +8,18 @@ redirect_from:
 ---
 
 
-Welcome to my homepage! I am a senior year undergraduate student at Tsinghua University, majoring in Electronic Engineering. I am seeking for graduate positions for 2025 fall.
+Welcome! I'm a first-year Ph.D. student at the Paul G. Allen School of Computer Science & Engineering at the University of Washington, advised by [Stephanie Wang](https://stephanie-wang.github.io/) and [Baris Kasikci](https://homes.cs.washington.edu/~baris/). I am also affiliated with the [SyFI Lab](https://syfi.cs.washington.edu/) at UW. I received my B.S. from Tsinghua University, where I worked with [Shuwen Deng](https://www.thu-haslab.org/author/shuwen-deng/). My research interests lie in optimizing machine learning workloads for heterogeneous computing systems, with a focus on efficient utilization of diverse hardware resources.
 
-My research interests:
+<!-- My past research focused on efficient LLM serving systems. I'm now working on general memory management for machine learning training, inference and post-training applications. -->
 
+<!-- My research interests:
+
+**Machine Learning Systems**
+- LLM serving, memory optimizations in training and inference
 **Computer Architecture**
 - Hardware-software co-optimization, prefetchers, replacement policies
-<div style="height:20px;"></div>
-**Machine Learning Systems**
-- LLM serving, long context serving, heterogeneous serving systems
+<div style="height:20px;"></div> -->
+
 
 
 <!-- This is the front page of a website that is powered by the [Academic Pages template](https://github.com/academicpages/academicpages.github.io) and hosted on GitHub pages. [GitHub pages](https://pages.github.com) is a free service in which websites are built and hosted from code and data stored in a GitHub repository, automatically updating when a new commit is made to the repository. This template was forked from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/) created by Michael Rose, and then extended to support the kinds of content that academics have: publications, talks, research, a portfolio, blog posts, and a dynamically-generated CV. You can fork [this template](https://github.com/academicpages/academicpages.github.io) right now, modify the configuration and markdown files, add your own PDFs and other content, and have your own site for free, with no ads!
