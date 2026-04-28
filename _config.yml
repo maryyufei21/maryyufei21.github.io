@@ -23,12 +23,12 @@ author:
   # Biographic information
   avatar           : "profile_uw2.jpg"
   name             : "Yufei Gao"
-  pronouns         : "" # example: "she/her"  
-  bio              : # "Short biography for the left-hand sidebar"
-  location         : "Beijing, China"
-  employer         : "Tsinghua University"
+  pronouns         : "she/her" # example: "she/her"  
+  bio              : "CS PhD Student, University of Washington"
+  location         : "Seattle, WA"
+  employer         : "University of Washington"
   uri              : # URL
-  email            : "ygao2306@gmail.com" 
+  email            : "yufeig21@cs.washington.edu" 
 
   # Academic websites
   arxiv            : # URL - Update with the correct link to your profile
