@@ -8,7 +8,7 @@ redirect_from:
 ---
 
 
-Welcome! I'm a first-year Ph.D. student at the Paul G. Allen School of Computer Science & Engineering at the University of Washington, advised by [Stephanie Wang](https://stephanie-wang.github.io/) and [Baris Kasikci](https://homes.cs.washington.edu/~baris/). I am also affiliated with the [SyFI Lab](https://syfi.cs.washington.edu/) at UW. I received my B.S. from Tsinghua University, where I worked with [Shuwen Deng](https://www.thu-haslab.org/author/shuwen-deng/). My research interests lie in optimizing machine learning workloads for heterogeneous computing systems, with a focus on efficient utilization of diverse hardware resources.
+Welcome! I'm a first-year CS Ph.D. student at the University of Washington, advised by [Stephanie Wang](https://stephanie-wang.github.io/) and [Baris Kasikci](https://homes.cs.washington.edu/~baris/). I am also affiliated with the [SyFI Lab](https://syfi.cs.washington.edu/) at UW. I received my B.S. from Tsinghua University, where I worked with [Shuwen Deng](https://www.thu-haslab.org/author/shuwen-deng/). My research interests lie in optimizing machine learning workloads for heterogeneous computing systems, with a focus on efficient utilization of diverse hardware resources.
 
 <!-- My past research focused on efficient LLM serving systems. I'm now working on general memory management for machine learning training, inference and post-training applications. -->
 
