@@ -4,7 +4,7 @@ collection: publications
 category: under_submission
 permalink: /publication/infmem
 excerpt: 'Dynamic GPU memory reallocation and offloading for memory-limited LLM inference'
-date: 2026-12-01
+date: 2026-10-01
 venue: ''
 slidesurl: ''
 paperurl: ''
