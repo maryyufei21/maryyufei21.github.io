@@ -15,6 +15,7 @@ My research lies at the intersection of systems and machine learning, focusing o
 ## News
 
 - **Dec 2026**: Submitted our paper on unified and adaptive GPU memory management for LLM inference.
+- **Nov 2026**: Released [Humanity's Last System](https://hlsbench.com/), a benchmark of coding agents building hyperspecialized inference systems.
 - **Sep 2025**: Started my Ph.D. at UW, supported by the Allen School First-Year Fellowship.
 - **Jul 2025**: [NanoFlow](/publication/Nanoflow) appeared at OSDI 2025.
 - **Mar 2025**: Our micro-op cache replacement paper appeared at HPCA 2025.
