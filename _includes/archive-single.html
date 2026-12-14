@@ -54,18 +54,13 @@
     <p class="archive__item-excerpt" itemprop="description"><p>{{ post.excerpt | markdownify | remove: '<p>' | remove: '</p>' }}<strong><a href="{{ base_path }}{{ post.url }}" rel="permalink"> Read more</a></strong></p></p>
     {% endif %}
     
-    {% if post.citation and post.paperurl and post.slidesurl %}
-      <p>Authors:{{ post.citation }}<br /><a href="{{ post.paperurl }}">Download Paper</a> | <a href="{{ post.slidesurl }}">Download Slides</a></p>
-    {% elsif post.citation and post.paperurl %}
-      <p>Authors:{{ post.citation }}<br /><a href="{{ post.paperurl }}">Download Paper</a></p>
-    {% elsif post.citation and post.slidesurl %}
-      <p>Authors:{{ post.citation }}<br /><a href="{{ post.slidesurl }}">Download Slides</a></p>
-    {% elsif post.citation %}
-      <p>Authors:{{ post.citation }}</p>
-    {% elsif post.paperurl %}
-      <p><a href=" {{ post.paperurl }} ">Download Paper</a></p>
-    {% elsif post.slidesurl %}
-      <p><a href="{{ post.slidesurl }}">Download Slides</a></p>
+    {% assign authors = post.citation | replace: 'Yufei Gao', '<strong>Yufei Gao</strong>' %}
+    {% capture links %}{% if post.paperurl and post.paperurl != '' %}<a href="{{ post.paperurl }}">Download Paper</a>{% endif %}{% if post.paperurl and post.paperurl != '' and post.slidesurl and post.slidesurl != '' %} | {% endif %}{% if post.slidesurl and post.slidesurl != '' %}<a href="{{ post.slidesurl }}">Download Slides</a>{% endif %}{% endcapture %}
+    {% assign links = links | strip %}
+    {% if post.citation and post.citation != '' %}
+      <p>Authors: {{ authors }}{% if links != '' %}<br />{{ links }}{% endif %}</p>
+    {% elsif links != '' %}
+      <p>{{ links }}</p>
     {% endif %}
 
   </article>
