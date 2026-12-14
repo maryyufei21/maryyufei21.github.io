@@ -1,14 +1,14 @@
 ---
 title: "NanoFlow: Towards Optimal Large Language Model Serving Throughput"
 collection: publications
-category: arxiv
+category: conferences
 permalink: /publication/Nanoflow
 excerpt: 'Throughput-oriented LLM serving system'
-date: 2024-08-22
-venue: 'arXiv'
+date: 2025-07-07
+venue: 'OSDI'
 slidesurl: 'http://maryyufei21.github.io/files/Nanoflow-slides.pdf'
 paperurl: 'http://maryyufei21.github.io/files/Nanoflow-paper.pdf'
-citation: 'Kan Zhu, Yilong Zhao, Liangyu Zhao, Gefei Zuo, Yile Gu, Dedong Xie, Yufei Gao, Qinyu Xu, Tian Tang, Zihao Ye, Keisuke Kamahori, Chien-Yu Lin, Stephanie Wang, Arvind Krishnamurthy, Baris Kasikci'
+citation: 'Kan Zhu, Yufei Gao, Yilong Zhao, Liangyu Zhao, Gefei Zuo, Yile Gu, Dedong Xie, Tian Tang, Qinyu Xu, Zihao Ye, Keisuke Kamahori, Chien-Yu Lin, Ziren Wang, Stephanie Wang, Arvind Krishnamurthy, Baris Kasikci'
 ---
 
 Abstract: The increasing usage of Large Language Models (LLMs) has resulted in a surging demand for planet-scale serving systems, where tens of thousands of GPUs continuously serve hundreds of millions of users. Consequently, throughput (under reasonable latency constraints) has emerged as a key metric that determines serving systems' performance. To boost throughput, various methods of inter-device parallelism (e.g., data, tensor, pipeline) have been explored. However, existing methods do not consider overlapping the utilization of different resources within a single device, leading to underutilization and sub-optimal performance.

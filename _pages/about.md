@@ -8,7 +8,16 @@ redirect_from:
 ---
 
 
-Welcome! I'm a first-year CS Ph.D. student at the University of Washington, advised by [Stephanie Wang](https://stephanie-wang.github.io/) and [Baris Kasikci](https://homes.cs.washington.edu/~baris/). I am also affiliated with the [SyFI Lab](https://syfi.cs.washington.edu/) at UW. I received my B.S. from Tsinghua University. My research interests lie in optimizing machine learning workloads for heterogeneous computing systems, with a focus on efficient utilization of diverse hardware resources.
+Welcome! I'm a second-year CS Ph.D. student at the University of Washington, advised by [Stephanie Wang](https://stephanie-wang.github.io/) and [Baris Kasikci](https://homes.cs.washington.edu/~baris/). I am also affiliated with the [SyFI Lab](https://syfi.cs.washington.edu/) at UW. I received my B.S. from Tsinghua University.
+
+My research lies at the intersection of systems and machine learning, focusing on efficient infrastructure that fully leverages modern hardware for LLM workloads. Recently I built a unified, adaptive memory manager for memory-limited LLM inference. I am now exploring serving systems for agentic workloads: frameworks that adapt to workload changes at runtime and let agents use their knowledge of what comes next to steer how they are served.
+
+## News
+
+- **Dec 2026**: Submitted our paper on unified and adaptive GPU memory management for LLM inference.
+- **Sep 2025**: Started my Ph.D. at UW, supported by the Allen School First-Year Fellowship.
+- **Jul 2025**: [NanoFlow](/publication/Nanoflow) appeared at OSDI 2025.
+- **Mar 2025**: Our micro-op cache replacement paper appeared at HPCA 2025.
 
 <!-- My past research focused on efficient LLM serving systems. I'm now working on general memory management for machine learning training, inference and post-training applications. -->
 
