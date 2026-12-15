@@ -2,6 +2,7 @@
 title: "Infmem: Unified and Adaptive Memory Management for LLM Inference"
 collection: publications
 category: under_submission
+pinned: true
 permalink: /publication/infmem
 excerpt: 'Dynamic GPU memory reallocation and offloading for memory-limited LLM inference'
 date: 2026-10-01

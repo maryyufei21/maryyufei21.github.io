@@ -14,7 +14,7 @@ My research lies at the intersection of systems and machine learning. Recently, 
 
 ## News
 
-- **Nov 2026**: We released [Humanity's Last System](https://hlsbench.com/), a benchmark testing whether coding agents can build inference systems specialized to the model, hardware, and workload. I built the generic serving task and the multi-tenant serving workload.
+- **Nov 2026**: We released [Humanity's Last System](https://hlsbench.com/), a benchmark testing whether coding agents can build inference systems specialized to the model, hardware, and workload.
 - **Oct 2026**: Submitted our paper on unified and adaptive GPU memory management for LLM inference.
 - **Sep 2025**: Started my Ph.D. at UW, supported by the Allen School First-Year Fellowship.
 - **Jul 2025**: [NanoFlow](/publication/Nanoflow) appeared at OSDI 2025.
