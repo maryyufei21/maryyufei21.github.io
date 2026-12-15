@@ -10,7 +10,7 @@ redirect_from:
 
 Welcome! I'm a second-year CS Ph.D. student at the University of Washington, advised by [Stephanie Wang](https://stephanie-wang.github.io/) and [Baris Kasikci](https://homes.cs.washington.edu/~baris/). I am also affiliated with the [SyFI Lab](https://syfi.cs.washington.edu/) at UW. I received my B.S. from Tsinghua University.
 
-My research lies at the intersection of systems and machine learning, focusing on efficient infrastructure that fully leverages modern hardware for LLM workloads. Recently I built a unified, adaptive memory manager for memory-limited LLM inference. I am now exploring serving systems for agentic workloads: frameworks that adapt to workload changes at runtime and let agents use their knowledge of what comes next to steer how they are served.
+My research lies at the intersection of systems and machine learning. Recently, I built [Infmem](/publication/infmem), a unified and adaptive memory manager for memory-limited LLM inference. I am currently exploring how serving systems and AI agents can adapt together at runtime: how a serving system can reconfigure its memory allocation, offloading, and scheduling as the workload changes, and how an agent's understanding of its task can shape how it is served.
 
 ## News
 
